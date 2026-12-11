@@ -16,11 +16,11 @@ My research focuses on graph learning, large language models, and deepfake detec
 
 ## News
 
-- **[Aug. 2026]** Our paper *Temporal Heterogeneous Graph Tokenization* was accepted to IEEE ICDM 2026.
-- **[Aug. 2026]** Our paper *Spatiotemporal Brain Hypergraph Contrastive Learning* was accepted to IEEE ICDM 2026.
-- **[Aug. 2026]** Our paper *Not All Clients Value the Same Meta-Path: Schema-Decoupled Federated Heterogeneous Graph Completion* was accepted to IEEE ICDM 2026.
-- **[Jan. 2026]** Our paper *Adaptive Multi-Interaction Web Semantic Graph Representation* was accepted to WWW 22026.
-- **[Jan. 2026]** Our paper *SPGCL: Subgraph Pattern-Aware Graph Contrastive Learning for High-Order Structural Representation* was accepted to WWW 22026.
+- **[Aug. 2026]** Our paper *Temporal Heterogeneous Graph Tokenization* was accepted to IEEE ICDM 2026 （CCF B）.
+- **[Aug. 2026]** Our paper *Spatiotemporal Brain Hypergraph Contrastive Learning* was accepted to IEEE ICDM 2026 (CCF B).
+- **[Aug. 2026]** Our paper *Not All Clients Value the Same Meta-Path: Schema-Decoupled Federated Heterogeneous Graph Completion* was accepted to IEEE ICDM 2026 (CCF B).
+- **[Jan. 2026]** Our paper *Adaptive Multi-Interaction Web Semantic Graph Representation* was accepted to WWW 22026 (CCF A).
+- **[Jan. 2026]** Our paper *SPGCL: Subgraph Pattern-Aware Graph Contrastive Learning for High-Order Structural Representation* was accepted to WWW 22026 (CCF A).
 
 {% include_relative _includes/publications.md %}
 
