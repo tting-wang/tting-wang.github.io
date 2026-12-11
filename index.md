@@ -4,7 +4,7 @@ layout: homepage
 
 ## About Me
 
-I am currently a Ph.D. student at the School of Economics and Management, Dalian University of Technology (DUT), advised by Prof. Xin Ye. I received my master's degree in Software Engineering from DUT in 2025.
+I am currently a Ph.D. student at the School of Economics and Management, Dalian University of Technology (DUT), advised by Prof. <a href="https://faculty.dlut.edu.cn/yexin/zh_CN/index.htm" target="_blank" rel="noopener noreferrer">Xin Ye</a>. I received my master's degree in Software Engineering from DUT in 2025.
 
 My research focuses on graph learning, large language models, and deepfake detection.
 
